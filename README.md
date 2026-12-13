@@ -1,4 +1,4 @@
-# Low Power Buttons for Homeassistant
+# Low Power Buttons for CH582F and Homeassistant
 
 Version 1.1.0 for the WeAct Studio CH582F Core Board.
 
@@ -21,7 +21,7 @@ A legacy BLE advertisement carries ten BTHome button slots in this configuration
 | 9 | A10 | B22 |
 | 10 | A11 | B23 |
 
-In Home Assistant, select the entity and trigger type shown in the table, then assign the action you want. Press each switch at least once before configuring its automation. The firmware retains the board's BLE address, so Home Assistant may continue to show a previously discovered name such as `abc 9D2C`.
+In Home Assistant, select the entity and trigger type shown in the table, then assign the action you want. Press each switch at least once before configuring its automation. The firmware retains the board's BLE address, so Home Assistant may continue to show a previously discovered names even if you change it in the code.
 
 ## Shared pin functions
 
